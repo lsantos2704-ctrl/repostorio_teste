@@ -1,0 +1,15 @@
+// Seleciona todos os botões de curtir do blog
+const botoesCurtir = document.querySelectorAll('.btn-leia-mais');
+
+// Adiciona um evento de clique para cada botão
+botoesCurtir.forEach(botao => {
+    botao.addEventListener('click', function() {
+        if (this.innerText === "Curtir Artigo") {
+            this.innerText = "❤️ Curtido!";
+            this.style.backgroundColor = "#e53935"; // Muda a cor para vermelho
+        } else {
+            this.innerText = "Curtir Artigo";
+            this.style.backgroundColor = "#2e7d32"; // Volta para o verde
+        }
+    });
+});
